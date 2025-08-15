@@ -1,0 +1,6 @@
+<svg width="200" height="50" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .heavy { font: bold 40px Sora, sans-serif; }
+  </style>
+  <text x="0" y="35" fill="#F4F5FC" class="heavy">AixSense</text>
+</svg>
